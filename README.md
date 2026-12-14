@@ -67,7 +67,7 @@ Aplikasi desktop sederhana untuk mengelola data mahasiswa (ID, Nama, Umur). Anta
 .
 ├── README.md
 ├── StudentGUI.java
-├── mysql-connector-j-xx.x.x.jar
+├── mysql-connector-j-26.10.0.jar
 ├── tampilan_awal.png
 └── setelah_tambah.png
 ```
