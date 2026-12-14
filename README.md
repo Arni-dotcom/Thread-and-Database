@@ -71,4 +71,3 @@ Aplikasi desktop sederhana untuk mengelola data mahasiswa (ID, Nama, Umur). Anta
 ├── tampilan_awal.png
 └── setelah_tambah.png
 ```
-
